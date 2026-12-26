@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+dukascopy_cache/
+paper_state.json
+paper_trades.jsonl
+*.log
+*_result.json
+backtest_result.json
